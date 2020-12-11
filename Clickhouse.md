@@ -1,1 +1,0 @@
-Clickhouse is pretty great.
