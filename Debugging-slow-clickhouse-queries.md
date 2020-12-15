@@ -40,6 +40,6 @@ order by duration_sec desc
 limit 10;
 ```
 
-### List processes
+### Show currently running query processes
 
 `SHOW PROCESSLIST`
