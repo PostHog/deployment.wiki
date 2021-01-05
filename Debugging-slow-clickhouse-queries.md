@@ -18,3 +18,7 @@ order by query_start_time desc limit 5;
 ### Show currently running query processes
 
 `SELECT elapsed, query, * FROM system.processes`
+
+### Recommended reading
+
+- https://www.slideshare.net/Altinity/clickhouse-query-performance-tips-and-tricks-by-robert-hodges-altinity-ceo
